@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز موعد | عيادة الماسة البيضاء</title>
+
+    
+    <link rel="stylesheet" href="css.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+        <nav>
+            <i onclick="delpages()" class="fa-solid fa-arrow-right disapear" style="color: rgb(240, 244, 247);"></i>
+        <i onclick="showedpages()" class="fa-solid fa-bars see" style="color: rgb(253, 252, 248);">
+    </i>
+    <ul id="ul">
+        <li><a href="index.html"> الرئيسية</a></li>
+        <li><a href="booking.html"> الحجز</a></li>
+        <li><a href="dashboard.html"> قاعدة التحكم<span>(للدكتور فقط)</span></a></li>
+        <li><a href="reviews.html"> التقييم</span></a></li>
+        <li><a href="doctor.html"> عن الدكتور<span>(الخبرة)</span></a></li>
+    </ul>
+</nav>
+
+<h3> DR. عبدالسلام محمد<i class="fa-solid fa-tooth" style="color: rgb(250, 249, 244);"></i></h3>
+</header>
+
+        <!-- Header -->
+
+        <div class="book">
+
+    <h3 class="hidden">إحجز موعدك</h3>
+
+    <div class="book-text hidden">
+
+        <h2>
+            ابتسامتك تبدأ بخطوة <br>
+            احجز موعدك بسهولة الآن
+        </h2>
+
+        <p>
+            فريقنا جاهز لاستقبالكم وتقديم أفضل رعاية
+            بأحدث تقنيات علاج وتجميل الأسنان داخل عيادة
+            الماسة البيضاء.
+        </p>
+
+    </div>
+
+    <div class="disc">
+
+        <div class="hidden">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div class="add">
+
+                <h2>موقع العيادة</h2>
+
+                <p>
+                القاهرة-التجمع الخامس-با القرب من محكمة القاهرة الجديدة-في العيادة رقم 208
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="hidden">
+
+            <i class="fa-solid fa-mobile-screen"></i>
+
+            <div class="add">
+
+                <h2>رقم التواصل</h2>
+
+                <p>
+                    يمكنك التواصل معنا للحجز أو الاستفسار
+                    في أي وقت خلال ساعات العمل<br>
+                    01113385257
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="hidden">
+
+            <i class="fa-regular fa-clock"></i>
+
+            <div class="add">
+
+                <h2>مواعيد العمل</h2>
+
+                <p>
+                من 10صباحأ حتي 8مساءً
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="hidden">
+
+            <i class="fa-regular fa-calendar-days"></i>
+
+            <div class="add">
+
+                <h2>أيام استقبال المرضى</h2>
+
+                <p>
+                    الحجز متاح طوال أيام الأسبوع
+                    ماعدا يوم الجمعة
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="infor hidden">
+
+        <input
+        type="text"
+        id="inp"
+        placeholder="أدخل اسمك بالكامل">
+
+        <input
+        type="tel"
+        id="tel"
+        pattern="[0-9]{11}"
+        maxlength="11"
+        minlength="11"
+        placeholder="رقم الهاتف">
+
+        <input
+        type="number"
+        id="number"
+        placeholder="العمر" min="5" max="100">
+        <select id="select">
+
+            <option value="" disabled selected>
+                اختر الخدمة المناسبة
+            </option>
+
+            <option>
+                تقويم الأسنان
+            </option>
+
+            <option>
+                تبييض الأسنان
+            </option>
+
+            <option>
+                حشو الأسنان
+            </option>
+
+            <option>
+                تجميل الأسنان
+            </option>
+
+            <option>
+                زراعة الأسنان
+            </option>
+
+        </select>
+
+        <div class="week">
+
+            <input type="checkbox" value="السبت " id="sat" class="check">
+            <label for="sat">السبت</label>
+
+            <input type="checkbox" value="الأحد " id="sun" class="check">
+            <label for="sun">الأحد</label>
+
+            <input type="checkbox" value="الإثنين " id="mon" class="check">
+            <label for="mon">الإثنين</label>
+
+            <input type="checkbox" value="الثلاثاء " id="tue" class="check">
+            <label for="tue">الثلاثاء</label>
+
+            <input type="checkbox" value="الأربع " id="wed" class="check">
+            <label for="wed">الأربعاء</label>
+
+            <input type="checkbox" value="الخميس " id="thu" class="check">
+            <label for="thu">الخميس</label>
+
+        </div>
+
+        <textarea
+        id="textarea"
+        cols="30"
+        rows="10"
+        placeholder="اكتب تفاصيل حالتك أو أي استفسار">
+        </textarea>
+
+        
+
+            <button id="send" onclick="read()" class="hidden">
+                <i class="fa-solid fa-paper-plane"></i>
+                تأكيد الحجز
+            </button>
+
+
+    </div></div>
+    <div class="location">
+
+<div class="location-text hidden">
+            <h2>
+                إعرف مكان العيادة
+            </h2>
+            <p>مكاننا مشهور ولن تتعب لتجدنا - عند محكمة القاهرة الجديدة</p>
+        </div>
+            
+                <button class="hidden" onclick='web()'>إضغط هنا لتعرف موقعنا علي الخريطة</button>
+            </div>
+<footer class="footer hidden">
+
+    <div class="footer-container">
+
+        <div class="footer-logo">
+            <h2>
+                DR. عبدالسلام محمد
+                <i class="fa-solid fa-tooth"></i>
+            </h2>
+
+            <p>
+                عيادة متخصصة في تقديم أحدث خدمات طب وتجميل الأسنان
+                بأفضل التقنيات الحديثة للحصول على ابتسامة مثالية.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>روابط سريعة</h3>
+
+            <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="booking.html">الحجز</a></li>
+                <li><a href="doctor.html">عن الدكتور</a></li>
+                <li><a href="reviews.html"> التقييم</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>تواصل معنا</h3>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                القاهرة - التجمع الخامس -  بميديكال بارك2 - بجوار محكمة القاهرة الجديدة - عيادة رقم 208
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                01113385257
+            </p>
+
+            <p>
+                <i class="fa-regular fa-clock"></i>
+                10 صباحاً - 8 مساءً
+            </p>
+        </div>
+
+        <div class="footer-social">
+            <h3>تابعنا</h3>
+
+            <div class="icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © 2026 جميع الحقوق محفوظة | عيادة الماسة البيضاء
+        </p>
+    </div>
+
+</footer>
+
+
+
+    </div>
+
+    <script src="animation.js"></script>
+    <script src="booking.js"></script>
+
+</body>
+</html>
